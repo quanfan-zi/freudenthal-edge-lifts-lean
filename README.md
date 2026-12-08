@@ -1,5 +1,7 @@
 # Freudenthal edge lifts in Lean 4
 
+This repository accompanies the paper [**The Scott-Vogelius element is inf-sup stable on Freudenthal meshes for $k \ge 4$**](https://arxiv.org/abs/2609.25690) by Siqi Ding, Pingbing Ming, Haijun Yu, and Quanfan Zhu (arXiv:2609.25690). The paper proves inf-sup stability of the three-dimensional Scott-Vogelius element on Freudenthal meshes for every velocity degree $k \ge 4$ through explicit local lifting operators and moment repairs.
+
 Formalization of the algebraic and local geometric properties of polynomial edge lifts and moment repairs on seven Freudenthal reference configurations.
 
 The code uses actual Cartesian vector polynomials, convex-hull tetrahedra, ordinary polynomial divergence, and Lebesgue cell integrals.

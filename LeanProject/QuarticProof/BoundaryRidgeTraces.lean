@@ -1,0 +1,6 @@
+import LeanProject.QuarticProof.BoundaryRidgeTraceOther
+import LeanProject.QuarticProof.BoundaryRidgeTraceSupport
+
+#print axioms LeanProject.Quartic.Boundary.ridgeSourceLift_target
+#print axioms LeanProject.Quartic.Boundary.ridgeSourceLift_other
+#print axioms LeanProject.Quartic.Boundary.ridgeSourceLift_support

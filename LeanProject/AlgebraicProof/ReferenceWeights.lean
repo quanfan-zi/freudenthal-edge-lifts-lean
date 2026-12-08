@@ -1,0 +1,13 @@
+import LeanProject.AlgebraicProof.ReferenceBodyWeight
+import LeanProject.AlgebraicProof.ReferenceFaceWeight
+import LeanProject.AlgebraicProof.ReferenceSingleWeight
+import LeanProject.AlgebraicProof.ReferenceDiagonalWeight
+import LeanProject.AlgebraicProof.ReferenceCoordinateWeight
+import LeanProject.AlgebraicProof.ReferenceRidgeWeight
+
+#print axioms LeanProject.Algebraic.bodyReferenceWeight
+#print axioms LeanProject.Algebraic.faceReferenceWeight
+#print axioms LeanProject.Algebraic.singleReferenceWeight
+#print axioms LeanProject.Algebraic.diagonalReferenceWeight
+#print axioms LeanProject.Algebraic.coordinateReferenceWeight
+#print axioms LeanProject.Algebraic.ridgeSourceReferenceWeight
